@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile Python scripts
+        run: python -m py_compile fetch_sam_opps.py update_index.py
+      - name: Check CLI help
+        run: python fetch_sam_opps.py --help
+      - name: Validate n8n workflow JSON
+        run: |
+          python - <<'PY'
+          import json
+          with open("n8n-sam-contracts-alert.json", encoding="utf-8") as fh:
+              data = json.load(fh)
+          nodes = data.get("nodes")
+          assert isinstance(nodes, list) and len(nodes) == 5
+          assert isinstance(data.get("connections"), dict)
+          raw = json.dumps(data)
+          assert "zhengheee~sam-gov-contracts-diff/run-sync-get-dataset-items" in raw
+          assert "HIGH" in raw
+          PY
+      - name: Verify CLI options and module imports
+        run: |
+          python - <<'PY'
+          import importlib
+          import subprocess
+          import sys
+
+          mod1 = importlib.import_module("fetch_sam_opps")
+          mod2 = importlib.import_module("update_index")
+          assert callable(getattr(mod1, "main", None))
+          assert callable(getattr(mod2, "main", None))
+          proc = subprocess.run([sys.executable, "fetch_sam_opps.py", "--help"], capture_output=True, text=True)
+          assert proc.returncode == 0
+          for flag in ("--keyword", "--types", "--naics", "--set-asides", "--limit", "--json"):
+              assert flag in proc.stdout
+          PY

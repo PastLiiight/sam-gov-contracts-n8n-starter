@@ -1,0 +1,192 @@
+{
+  "name": "Past Light — SAM.gov Federal Contracts & RFP Daily Alert",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 9,
+              "triggerAtMinute": 45
+            }
+          ]
+        }
+      },
+      "id": "pl-sam-schedule",
+      "name": "Daily SAM.gov RFP Check",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zhengheee~sam-gov-contracts-diff/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.APIFY_API_TOKEN }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"keyword\": \"\",\n  \"noticeTypes\": [\"o\", \"k\", \"p\", \"r\"],\n  \"naicsCodes\": [],\n  \"setAsides\": [],\n  \"onlyActive\": true,\n  \"fetchDetails\": true,\n  \"maxItems\": 35\n}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "pl-sam-apify",
+      "name": "Run Apify SAM.gov Contracts Diff",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "priority-is-high",
+              "leftValue": "={{ $json.priority }}",
+              "rightValue": "HIGH",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "pl-sam-if",
+      "name": "High Priority Federal RFP?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        740,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const r = $json;\nconst flags = Array.isArray(r.signal_flags) ? r.signal_flags.join(', ') : '';\nconst naics = Array.isArray(r.naics_codes) && r.naics_codes.length ? r.naics_codes.join(', ') : 'n/a';\nconst days = r.days_until_deadline != null ? `${r.days_until_deadline} days left` : 'Deadline n/a';\nconst loc = [r.pop_city, r.pop_state].filter(Boolean).join(', ') || 'n/a';\nconst lines = [\n  `[SAM.GOV ${r.notice_type || r.notice_type_code || 'RFP'} | ${r.priority || 'HIGH'}] ${r.title || r.solicitation_number}`,\n  `Solicitation: ${r.solicitation_number || r.opportunity_id} | Dept/Agency: ${r.agency || r.department || 'n/a'}`,\n  `Set-Aside: ${r.set_aside_code || 'Unrestricted'} | NAICS: ${naics} | PSC: ${r.psc_code || 'n/a'}`,\n  `Deadline: ${r.response_deadline || 'n/a'} (${days}) | Place: ${loc}`,\n  `CO Contact: ${r.primary_contact_name || 'n/a'} <${r.primary_contact_email || 'n/a'}>${r.primary_contact_phone ? ` | ${r.primary_contact_phone}` : ''}`,\n  `Signals: ${flags || 'HIGH'}`,\n  `SHA-256: ${r.snapshot_sha256 || ''}`,\n  `SAM.gov URL: ${r.opportunity_url || ''}`\n];\nreturn {\n  json: {\n    opportunity_id: r.opportunity_id,\n    solicitation_number: r.solicitation_number,\n    notice_type_code: r.notice_type_code,\n    notice_type: r.notice_type,\n    priority: r.priority,\n    signal_flags: r.signal_flags || [],\n    title: r.title,\n    department: r.department,\n    agency: r.agency,\n    naics_codes: r.naics_codes || [],\n    set_aside_code: r.set_aside_code,\n    response_deadline: r.response_deadline,\n    days_until_deadline: r.days_until_deadline,\n    primary_contact_name: r.primary_contact_name,\n    primary_contact_email: r.primary_contact_email,\n    snapshot_sha256: r.snapshot_sha256,\n    opportunity_url: r.opportunity_url,\n    alert_text: lines.join('\\n')\n  }\n};"
+      },
+      "id": "pl-sam-format",
+      "name": "Format SAM.gov RFP Alert",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        980,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ALERT_WEBHOOK_URL }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: $json.alert_text, opportunity_id: $json.opportunity_id, solicitation_number: $json.solicitation_number, notice_type: $json.notice_type, priority: $json.priority, signal_flags: $json.signal_flags, title: $json.title, department: $json.department, agency: $json.agency, naics_codes: $json.naics_codes, set_aside_code: $json.set_aside_code, response_deadline: $json.response_deadline, days_until_deadline: $json.days_until_deadline, primary_contact_name: $json.primary_contact_name, primary_contact_email: $json.primary_contact_email, snapshot_sha256: $json.snapshot_sha256, opportunity_url: $json.opportunity_url }) }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "pl-sam-webhook",
+      "name": "Push Slack / Webhook Alert",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1220,
+        240
+      ]
+    }
+  ],
+  "connections": {
+    "Daily SAM.gov RFP Check": {
+      "main": [
+        [
+          {
+            "node": "Run Apify SAM.gov Contracts Diff",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Apify SAM.gov Contracts Diff": {
+      "main": [
+        [
+          {
+            "node": "High Priority Federal RFP?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "High Priority Federal RFP?": {
+      "main": [
+        [
+          {
+            "node": "Format SAM.gov RFP Alert",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Format SAM.gov RFP Alert": {
+      "main": [
+        [
+          {
+            "node": "Push Slack / Webhook Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "1",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
