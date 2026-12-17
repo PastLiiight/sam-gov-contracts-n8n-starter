@@ -2,7 +2,7 @@
 
 Automatically refreshed daily at **08:25 UTC** directly from official `sam.gov/api/prod/sgs/v1/search/` + `sam.gov/api/prod/opps/v2/opportunities/{id}` public APIs (zero API keys, zero login, zero HTML scraping).
 
-- **Last Refreshed (UTC)**: `2026-12-17T17:12:08Z`
+- **Last Refreshed (UTC)**: `2026-12-17T17:14:08Z`
 - **Active Upstream Federal Solicitations**: `30585`
 - **Snapshot Coverage**: `30` latest modified opportunities
 - **High Priority**: `24` | **Active RFPs**: `24` | **Small Biz Set-Asides**: `20` | **Direct CO Emails**: `30`
