@@ -2,10 +2,10 @@
 
 Automatically refreshed daily at **08:25 UTC** directly from official `sam.gov/api/prod/sgs/v1/search/` + `sam.gov/api/prod/opps/v2/opportunities/{id}` public APIs (zero API keys, zero login, zero HTML scraping).
 
-- **Last Refreshed (UTC)**: `2026-12-30T08:31:51Z`
-- **Active Upstream Federal Solicitations**: `28152`
+- **Last Refreshed (UTC)**: `2026-12-31T08:31:25Z`
+- **Active Upstream Federal Solicitations**: `27324`
 - **Snapshot Coverage**: `30` latest modified opportunities
-- **High Priority**: `28` | **Active RFPs**: `28` | **Small Biz Set-Asides**: `15` | **Direct CO Emails**: `30`
+- **High Priority**: `25` | **Active RFPs**: `25` | **Small Biz Set-Asides**: `16` | **Direct CO Emails**: `30`
 
 > Need NAICS/set-aside filtering, scheduled cloud runs, MCP tools, or Slack/HubSpot GovCon capture alerts? Run the hosted Apify Actor: **[https://apify.com/zhengheee/sam-gov-contracts-diff](https://apify.com/zhengheee/sam-gov-contracts-diff)**
 
@@ -13,36 +13,36 @@ Automatically refreshed daily at **08:25 UTC** directly from official `sam.gov/a
 
 | Priority | Type | Solicitation & Title | Agency / Dept | Set-Aside | NAICS | Deadline | Days Left | State | CO Email | SHA-256 (12) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `HIGH` | `k` | [SPE7M227T1559](https://sam.gov/opp/991ce34419f24fa8874921fb69243380/view) — 53--GASKET | DEFENSE LOGISTICS AGENCY | `Open` | `339991` | `2027-01-11` | `12` | `n/a` | `DibbsBSM@dla.mil` | `51836b09f0b9` |
-| `HIGH` | `k` | [SPE7M227T1547](https://sam.gov/opp/b7760c1faf754c95a1b16f8fc29cb6e4/view) — 63--BELL,ELECTRICAL | DEFENSE LOGISTICS AGENCY | `SBA` | `335999` | `2027-01-11` | `12` | `n/a` | `DibbsBSM@dla.mil` | `b2d00eda2311` |
-| `HIGH` | `k` | [SPE7M227T1561](https://sam.gov/opp/6d8a9f18c769431cbac3323e5ebf8339/view) — 36--CARTRIDGE,TONER | DEFENSE LOGISTICS AGENCY | `HZC` | `325180` | `2027-01-11` | `12` | `n/a` | `DibbsBSM@dla.mil` | `61ed8ab2a358` |
-| `HIGH` | `k` | [SPE4A527T6059](https://sam.gov/opp/b4d2b48ab99e4bfd8cdd45ad5db2ee65/view) — 16--CONE AND ROLLER ASSEMB | DEFENSE LOGISTICS AGENCY | `Open` | `336413` | `2027-01-07` | `8` | `n/a` | `DibbsBSM@dla.mil` | `8233a5eac999` |
-| `HIGH` | `k` | [SPE4A627T459L](https://sam.gov/opp/573b0d8b07064945b250be74d6ffb592/view) — 53--SCREW,MACHINE | DEFENSE LOGISTICS AGENCY | `Open` | `332722` | `2027-01-07` | `8` | `n/a` | `DibbsBSM@dla.mil` | `a200ab1059e1` |
-| `HIGH` | `k` | [SPE4A627T459N](https://sam.gov/opp/ee85c7ec489f4e7380823dd2a6f1cc51/view) — 62--LOUVER,LIGHT | DEFENSE LOGISTICS AGENCY | `SBA` | `336320` | `2027-01-07` | `8` | `n/a` | `DibbsBSM@dla.mil` | `c8df7ddf5765` |
-| `HIGH` | `k` | [SPE4A627T459H](https://sam.gov/opp/f590df3157194ecdb563cad597c959f5/view) — 53--NUT,SELF-LOCKING,HEXAG | DEFENSE LOGISTICS AGENCY | `SBA` | `332722` | `2027-01-07` | `8` | `n/a` | `DibbsBSM@dla.mil` | `cbee699859c2` |
-| `HIGH` | `k` | [SPE4A627T459B](https://sam.gov/opp/ca8adbfcaf5a478fb85b451994f1a085/view) — 31--BEARING,BALL,ANNULAR | DEFENSE LOGISTICS AGENCY | `Open` | `332991` | `2027-01-07` | `8` | `n/a` | `DibbsBSM@dla.mil` | `a445e8251e52` |
-| `HIGH` | `k` | [SPE4A627T458L](https://sam.gov/opp/1635cf73a15f4228a7530fbb426d8079/view) — 61--CABLE ASSEMBLY,POWER,E | DEFENSE LOGISTICS AGENCY | `SDVOSBC` | `334419` | `2027-01-06` | `7` | `n/a` | `DibbsBSM@dla.mil` | `78352bfa29f6` |
-| `HIGH` | `k` | [SPE4A627T458N](https://sam.gov/opp/111ebe0e2e4c414a8460de0f8d4478ae/view) — 53--RIVET,BLIND | DEFENSE LOGISTICS AGENCY | `HZC` | `332510` | `2027-01-06` | `7` | `n/a` | `DibbsBSM@dla.mil` | `51359222a881` |
-| `HIGH` | `k` | [SPE8E927T0912](https://sam.gov/opp/1d524890cb7d462285da7a754968edff/view) — 95--BAR,METAL | DEFENSE LOGISTICS AGENCY | `SBA` | `332111` | `2027-01-11` | `12` | `n/a` | `DibbsBSM@dla.mil` | `3f130c644e46` |
-| `HIGH` | `k` | [SPE4A627T458K](https://sam.gov/opp/7bba5ebb03244a62a2e660767b7e883d/view) — 59--INSULATION CLOTH,ELECT | DEFENSE LOGISTICS AGENCY | `Open` | `335999` | `2027-01-06` | `7` | `n/a` | `DibbsBSM@dla.mil` | `862c1d0ab7af` |
-| `HIGH` | `k` | [FA452827QAS21](https://sam.gov/opp/ba17d2d090404b389ef3f520e9132173/view) — MAF kitchen Equipment Diagnosis and Repair BPA | DEPT OF THE AIR FORCE | `SBA` | `811412` | `2027-01-15` | `16` | `ND` | `anthony.salvestrini@us.af.mil` | `197f4cda1499` |
-| `HIGH` | `k` | [SPE4A627T458C](https://sam.gov/opp/c2d9fec032694a1f9480cbd49acc711b/view) — 59--CABLE ASSEMBLY,SPECIAL | DEFENSE LOGISTICS AGENCY | `SBA` | `335931` | `2027-01-06` | `7` | `n/a` | `DibbsBSM@dla.mil` | `9b63a5da11e3` |
-| `HIGH` | `o` | [N3220527Q7081](https://sam.gov/opp/45c9fedbf17344fb8ce5bfa4a42a5820/view) — USNS NEWPORT VACUUM SEWAGE MATERIAL | DEPT OF THE NAVY | `Open` | `332913` | `2027-01-13` | `14` | `VA` | `matias.l.parker.civ@us.navy.mil` | `492ac20600f6` |
-| `HIGH` | `k` | [N0024427Q0026](https://sam.gov/opp/0fb75691c3c84301b134fe36488031aa/view) — Commercial Internet Transport Service - Speeds up to 10 Gbps | DEPT OF THE NAVY | `SBA` | `517111` | `2027-01-05` | `6` | `CA` | `james.j.obbanya.civ@us.navy.mil` | `eaa0727bd366` |
-| `HIGH` | `k` | [SPE7M527U0217](https://sam.gov/opp/f6095e6366604366ae37a49f50f4aecb/view) — 59--BRACKET,ELECTRICAL CON | DEFENSE LOGISTICS AGENCY | `SBA` | `334417` | `2027-01-13` | `14` | `n/a` | `DibbsBSM@dla.mil` | `157cc043104e` |
-| `HIGH` | `k` | [SPE7M527U0220](https://sam.gov/opp/ae6ddca651ca43258b5c5eabf82c5678/view) — 59--CIRCUIT BREAKER | DEFENSE LOGISTICS AGENCY | `SDVOSBC` | `335313` | `2027-01-13` | `14` | `n/a` | `DibbsBSM@dla.mil` | `9ec31ceb9aec` |
-| `HIGH` | `k` | [SPE7L427U0355](https://sam.gov/opp/3ae4ae76155e4b04886e9f2b6426c4d4/view) — 53--BOOT,DUST AND MOISTURE | DEFENSE LOGISTICS AGENCY | `Open` | `332722` | `2027-01-13` | `14` | `n/a` | `DibbsBSM@dla.mil` | `32441a2afa17` |
-| `HIGH` | `k` | [SPE7M527U0216](https://sam.gov/opp/a6121fdb2521484ead01459bfb513a67/view) — 59--SWITCH,ROTARY | DEFENSE LOGISTICS AGENCY | `SBA` | `334419` | `2027-01-13` | `14` | `n/a` | `DibbsBSM@dla.mil` | `a691cdd68e52` |
-| `HIGH` | `k` | [SPE7M527U0218](https://sam.gov/opp/354b3a25302943bd9f55b21a4dec3ec4/view) — 59--ANTENNA | DEFENSE LOGISTICS AGENCY | `Open` | `334220` | `2027-01-13` | `14` | `n/a` | `DibbsBSM@dla.mil` | `a19c14692567` |
-| `HIGH` | `k` | [SPE7L327U2209](https://sam.gov/opp/2b361b8e665f4e85a4adeb20faa069a8/view) — 47--CLAMP,HOSE | DEFENSE LOGISTICS AGENCY | `Open` | `332996` | `2027-01-13` | `14` | `n/a` | `DibbsBSM@dla.mil` | `1d77705b7e40` |
-| `HIGH` | `k` | [SPE7L427U0358](https://sam.gov/opp/a782d86ae8dd4e219af2287c23cbfc2b/view) — 53--PIN,STRAIGHT,HEADED | DEFENSE LOGISTICS AGENCY | `Open` | `332618` | `2027-01-13` | `14` | `n/a` | `DibbsBSM@dla.mil` | `4f5f21b1149b` |
-| `HIGH` | `k` | [SPE7L127U0329](https://sam.gov/opp/c053a9e9ed2649569b1e614aaa6c9d55/view) — 53--CLAMP,LOOP | DEFENSE LOGISTICS AGENCY | `SBA` | `332510` | `2027-01-13` | `14` | `n/a` | `DibbsBSM@dla.mil` | `7f7a12d6af22` |
-| `HIGH` | `k` | [SPE7L127T8760](https://sam.gov/opp/451ce9feba794d48a713f73edc169f22/view) — 10--BRACKET,MOUNTING | DEFENSE LOGISTICS AGENCY | `SBA` | `332722` | `2027-01-11` | `12` | `n/a` | `DibbsBSM@dla.mil` | `97517cdfbe7e` |
-| `HIGH` | `k` | [SPE7L327U2211](https://sam.gov/opp/985fd727d28243cb8896074bd1ac90bb/view) — 10--CLEANING KIT,GUN | DEFENSE LOGISTICS AGENCY | `Open` | `332994` | `2027-01-13` | `14` | `n/a` | `DibbsBSM@dla.mil` | `cf471fbe5c98` |
-| `HIGH` | `k` | [SPE7L327U2213](https://sam.gov/opp/f5a3e5d176ad4c78b8a9843d0ce56807/view) — 53--BRACKET,MOUNTING | DEFENSE LOGISTICS AGENCY | `Open` | `332510` | `2027-01-13` | `14` | `n/a` | `DibbsBSM@dla.mil` | `31916d4d3448` |
-| `HIGH` | `k` | [SPE4A627U0478](https://sam.gov/opp/f55a26687c744d7e93c9a240fcea16a1/view) — 66--GAGE,PRESSURE,DIAL IND | DEFENSE LOGISTICS AGENCY | `Open` | `334519` | `2027-01-13` | `14` | `n/a` | `DibbsBSM@dla.mil` | `096593aed9f9` |
-| `MEDIUM` | `p` | [NOI-OLAO-27-000735](https://sam.gov/opp/c1854567ab434b93a26dc5dfe26844c9/view) — iPharmaSupports FDOPA Trasis cassettes (Notice of Intent to  | NATIONAL INSTITUTES OF HEALTH | `Open` | `325412` | `2027-01-04` | `5` | `MD` | `lu-chang.lu@nih.gov` | `73e9627b985e` |
-| `MEDIUM` | `p` | [NOI-OLAO-27-000221](https://sam.gov/opp/351728cfb2404009bfc4bd0d3e81ffa6/view) — TRASIS equipment maintenance from iPharmaSupports LLC (Notic | NATIONAL INSTITUTES OF HEALTH | `Open` | `811210` | `2027-01-05` | `6` | `MD` | `lu-chang.lu@nih.gov` | `4b7215dcee5a` |
+| `HIGH` | `k` | [SPE7L127T8828](https://sam.gov/opp/7d436385e50b498d9c47753d30c9a1d5/view) — 30--COVER,GEAR BOX | DEFENSE LOGISTICS AGENCY | `SBA` | `333613` | `2027-01-11` | `11` | `n/a` | `DibbsBSM@dla.mil` | `5213626b001a` |
+| `HIGH` | `o` | [N0040627Q0115](https://sam.gov/opp/ba0b3025e8704943830ad8beab6ea3e9/view) — 4720 FLEXIBLE HOSE | DEPT OF THE NAVY | `SBA` | `326220` | `2027-02-12` | `43` | `n/a` | `LORRAINE.M.SMALL.CIV@US.NAVY.MIL` | `4077fc59aa53` |
+| `HIGH` | `k` | [SPE7L127U0334](https://sam.gov/opp/7155d38bc2ee46ec949172a55b93f4fe/view) — 53--COVER,ACCESS | DEFENSE LOGISTICS AGENCY | `Open` | `332722` | `2027-01-14` | `14` | `n/a` | `DibbsBSM@dla.mil` | `7fe98a645a40` |
+| `HIGH` | `o` | [N6945027R0004](https://sam.gov/opp/285aed4c84d94c0192a1fe4fef4a781f/view) — RFP - P1050 MAINTENANCE HANGAR AT NAS JRB FORT WORTH, TEXAS | DEPT OF THE NAVY | `Open` | `236220` | `2027-01-08` | `8` | `n/a` | `cynthia.a.mcmonigle.civ@us.navy.mi` | `4f6913a95175` |
+| `HIGH` | `k` | [SPE7L127U0333](https://sam.gov/opp/9ec48e804024438c94882db3939cb64f/view) — 53--ROOF HATCH ASSEMBLY | DEFENSE LOGISTICS AGENCY | `SBA` | `332510` | `2027-01-14` | `14` | `n/a` | `DibbsBSM@dla.mil` | `a46865f04444` |
+| `HIGH` | `k` | [SPE7L427U0363](https://sam.gov/opp/e32460cb126b40fb904135f270eb6f57/view) — 29--GLOW PLUG | DEFENSE LOGISTICS AGENCY | `HZC` | `336320` | `2027-01-14` | `14` | `n/a` | `DibbsBSM@dla.mil` | `59a3495b8e44` |
+| `HIGH` | `k` | [SPE4A627U0485](https://sam.gov/opp/50ddab98a1254f0598a6506dfc922934/view) — 61--CABLE AND CONDUIT ASSE | DEFENSE LOGISTICS AGENCY | `SBA` | `334419` | `2027-01-14` | `14` | `n/a` | `DibbsBSM@dla.mil` | `3b3297792e7a` |
+| `HIGH` | `k` | [SPE7L327U2580](https://sam.gov/opp/bcd066f7cc534337b3cb3b7e9f75d94a/view) — 25--COVER ASSEMBLY,DUST | DEFENSE LOGISTICS AGENCY | `Open` | `336992` | `2027-01-14` | `14` | `n/a` | `DibbsBSM@dla.mil` | `54b24b61e9aa` |
+| `HIGH` | `k` | [SPE7L427U0364](https://sam.gov/opp/7a44d335b20743658434a35b0cb2e67b/view) — 53--SEAL,PLAIN | DEFENSE LOGISTICS AGENCY | `SBA` | `339991` | `2027-01-14` | `14` | `n/a` | `DibbsBSM@dla.mil` | `8d2ee8decc2e` |
+| `HIGH` | `k` | [SPE7M527U0221](https://sam.gov/opp/5ee53b094a9f46c4989675004469234c/view) — 59--CONNECTOR,PLUG,ELECTRI | DEFENSE LOGISTICS AGENCY | `SBA` | `334417` | `2027-01-14` | `14` | `n/a` | `DibbsBSM@dla.mil` | `9acb66ed21c4` |
+| `HIGH` | `k` | [SPE4A627U0484](https://sam.gov/opp/a32a9372cd084f5c80a9e55d4b15c430/view) — 53--SCREW,MACHINE | DEFENSE LOGISTICS AGENCY | `SBA` | `332722` | `2027-01-14` | `14` | `n/a` | `DibbsBSM@dla.mil` | `5aac61ff027f` |
+| `HIGH` | `k` | [SPE7M527U0222](https://sam.gov/opp/af6faa40b167471aa57ea2bd7f2b1caf/view) — 59--INSERT,ELECTRICAL CONN | DEFENSE LOGISTICS AGENCY | `Open` | `332112` | `2027-01-14` | `14` | `n/a` | `DibbsBSM@dla.mil` | `904c8e70b550` |
+| `HIGH` | `k` | [N61331-27-Q-JC07](https://sam.gov/opp/5f9d3d45e9ea42c1a918209d7667a157/view) — Sole Source to RP America Inc., to Acquire Annual Maintenanc | DEPT OF THE NAVY | `Open` | `811210` | `2027-01-04` | `4` | `FL` | `Jessica.D.Clark27.civ@us.navy.mil` | `6e71e36b5c85` |
+| `HIGH` | `k` | [140RR027Q0092](https://sam.gov/opp/bce079328fba46fca4d34d3166ac0b68/view) — J--Inspection, Maintenance and Repair of Vertical Pum | DEPARTMENTAL OFFICES | `SBA` | `811310` | `2027-01-06` | `6` | `n/a` | `nandini_johnson@ios.doi.gov` | `00c20ff7e3dd` |
+| `HIGH` | `k` | [86615527R00001](https://sam.gov/opp/a0d210f6986848e081b29b813f466c42/view) — Master Subservicer Support Services | HOUSING AND URBAN DEVELOPMENT, | `Open` | `523150` | `2027-02-24` | `55` | `VA` | `Kimberly.M.Campbell@hud.gov` | `19922e876f55` |
+| `HIGH` | `o` | [N6264927QH008](https://sam.gov/opp/4122876c61c84674b5fe38766ce34fb2/view) — NCTS Guam Wireless Services and Devices | DEPT OF THE NAVY | `SBA` | `517112` | `2027-01-07` | `7` | `GU` | `jason.q.perez.civ@us.navy.mil` | `97d7fee0a50a` |
+| `HIGH` | `o` | [HQC00427RE001](https://sam.gov/opp/8325b77c0d5e41f285e1ab3d769d817d/view) — SHELVING: FURNISH, DELIVERY, AND INSTALLATION | DEFENSE COMMISSARY AGENCY (DEC | `Open` | `337215` | `2027-01-18` | `18` | `n/a` | `hawanda.steadman@deca.mil` | `f1cd22dcf5e1` |
+| `HIGH` | `o` | [140LL027Q0058](https://sam.gov/opp/b75dc3b850d146b39b0faf0af776f78d/view) — D--NM/OK/TX BASE PERSONAL LOCATOR DEVICE | DEPARTMENTAL OFFICES | `SDVOSBC` | `561621` | `2027-01-12` | `12` | `n/a` | `scott_voigt@ios.doi.gov` | `67a1887848f8` |
+| `HIGH` | `k` | [W91QVN26RA087](https://sam.gov/opp/a9126546538c40fda2876c3ef9244a61/view) — REPAIR DETERIORATED ROAD AND PARKING LOT | DEPT OF THE ARMY | `Open` | `237310` | `2026-12-31` | `0` | `n/a` | `myonghui.hong.ln@army.mil` | `841d2bf18605` |
+| `HIGH` | `o` | [140FF027Q0136](https://sam.gov/opp/416750c3bb9c4c64b67353ed88d812c8/view) — Y--CA-SAN DIEGO NWR-INSTALL NEW FENCE | DEPARTMENTAL OFFICES | `Open` | `238990` | `2027-01-12` | `12` | `n/a` | `tiffannie_pannell@ios.doi.gov` | `1d8e2b1cc146` |
+| `HIGH` | `o` | [W912PL279A002](https://sam.gov/opp/7a22c14bd2d14c268415e55a4d35a3b2/view) — Consolidated Airfield Control Tower, Fire Station 41, and Ba | DEPT OF THE ARMY | `Open` | `236220` | `2027-02-04` | `35` | `n/a` | `Cameron.Stokes@usace.army.mil` | `4a7fd617aabb` |
+| `HIGH` | `o` | [W912DW27RA017](https://sam.gov/opp/c66c613f06544309860af3b601dd93fa/view) — Joint Base Lewis McChord (JBLM) Multi Domain Task Force (MDT | DEPT OF THE ARMY | `SBA` | `236220` | `2027-01-11` | `11` | `n/a` | `cassandra.p.gonzalez@usace.army.mi` | `8368d3763df4` |
+| `HIGH` | `o` | [SPMYM427Q3144](https://sam.gov/opp/a20c36102a284537855542b0c08dc5cb/view) — NUT | DEFENSE LOGISTICS AGENCY | `SBA` | `332722` | `2027-01-06` | `6` | `n/a` | `AMANDA.N.RAGSDALE.CIV@US.NAVY.MIL` | `c7a199ada667` |
+| `HIGH` | `k` | [36C120B27Q0202](https://sam.gov/opp/9a45481156eb4b0c8854a6aef6d7b1fb/view) — Audiocare Bridge Extension | VETERANS AFFAIRS, DEPARTMENT O | `Open` | `513210` | `2027-12-31` | `365` | `NJ` | `james.morgan10@va.gov` | `9520aff65c47` |
+| `HIGH` | `o` | [FA487727Q0004](https://sam.gov/opp/b2575dd55621488a928753bc3493a62a/view) — 79HMU/55RGS Climate-Controlled Conex Containers | DEPT OF THE AIR FORCE | `SBA` | `332439` | `2027-01-11` | `11` | `AZ` | `micky.hallman.1@us.af.mil` | `ebb6b716f59e` |
+| `MEDIUM` | `r` | [FA524027S1000](https://sam.gov/opp/851d09f8c7f84cf99d7699c838222dd3/view) — SOURCES SOUGHT - 36 LRS/ LGRF Packaging, Transportation, and | DEPT OF THE AIR FORCE | `Open` | `562211` | `2027-01-06` | `6` | `GU` | `louella.navarrete@us.af.mil` | `8ccc917b725d` |
+| `MEDIUM` | `p` | [N0040627Q0115](https://sam.gov/opp/8bcf6d3ac4574bd68837e6ed7a1cc3e0/view) — 4720 FLEXIBLE HOSE | DEPT OF THE NAVY | `SBA` | `326220` | `2027-02-12` | `43` | `n/a` | `LORRAINE.M.SMALL.CIV@US.NAVY.MIL` | `0975f74ce2f9` |
+| `MEDIUM` | `p` | [SPRTA1-27-R-0197](https://sam.gov/opp/e11473cecfa64b29841d2502e8a15562/view) — TRANSMITTER,TEMPERA | DEFENSE LOGISTICS AGENCY | `Open` | `336412` | `2027-02-17` | `48` | `n/a` | `wannie.debouse@us.af.mil` | `a4ea09f15b5b` |
+| `MEDIUM` | `r` | [36C26127Q0083](https://sam.gov/opp/275b42489ca14ba5b5f5ff414bb32bf6/view) — Q301-- Post heart transplant rejection surveillance tests | VETERANS AFFAIRS, DEPARTMENT O | `Open` | `621511` | `2027-01-12` | `12` | `CA` | `cynthia.diezel@va.gov` | `4da0684f0c94` |
+| `MEDIUM` | `r` | [SOLICITATION_NUMBER_391834](https://sam.gov/opp/f4df2c0b5b544dbca8db1efcf47377e0/view) — SOLICITATION NUMBER 391834 "AMMONIA MONITORING INSTRUMENTATI | ENERGY, DEPARTMENT OF | `SBA` | `541330` | `2027-01-11` | `11` | `WA` | `jason_b_sperling@rl.gov` | `7717c02c0be2` |
 
 ## Priority Signal Definitions
 
